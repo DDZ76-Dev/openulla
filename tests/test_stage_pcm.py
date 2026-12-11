@@ -6,7 +6,13 @@ import sys
 import wave
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
+pytestmark = pytest.mark.skipif(
+    not (ROOT / "repos/airpods5-ulla-research/post74-radio").is_dir(),
+    reason="needs Colorfulshadow/airpods5-ulla-research cloned into repos/",
+)
 
 
 def test_pcm_wav_stages_partial_final_block(tmp_path):

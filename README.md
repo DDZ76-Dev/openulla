@@ -1,4 +1,4 @@
-# AirPods ULLA research (Windows)
+# OpenULLA for Windows: AirPods Pro 3
 
 Research and tooling toward Apple's ultra-low-latency audio (ULLA) for stock
 AirPods Pro 3 from a Windows PC. The control path builds on
@@ -37,8 +37,14 @@ evidence levels (hardware, binary, static, hypothesis) are in
 
 ## Setup
 
-1. Clone the upstream references into `repos/`. Some tools import them at
-   run time: `scripts/Update-Repositories.ps1` reads
+This tree lives in `windows/` of the
+[DDZ76-Dev/openulla](https://github.com/DDZ76-Dev/openulla) fork of
+[Colorfulshadow/openulla](https://github.com/Colorfulshadow/openulla). The
+tools import OpenULLA from the fork root automatically.
+
+1. Optional for the PCM staging tools:
+   `git clone https://github.com/Colorfulshadow/airpods5-ulla-research windows/repos/airpods5-ulla-research`.
+   `scripts/Update-Repositories.ps1` clones all reference repos listed in
    `scripts/repositories.json`.
 2. Firmware is **not** included. The tools that need it expect
    `%TEMP%\airpods-ulla-assets` (see `development/ULLA/firmware_inventory.py`).
