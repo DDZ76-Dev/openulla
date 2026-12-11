@@ -1,0 +1,35 @@
+# --- Never publish (AGENTS.md): private data, Apple firmware, upstream checkouts ---
+# Hardware captures: contain Bluetooth addresses, HCI traces, daemon state
+/captures/
+*.etl
+*.cf32
+*.iq
+# Apple firmware and anything extracted from it (not redistributable)
+/firmware/
+*.ipsw
+*.bin
+*.img4
+*.im4p
+# Upstream reference checkouts: link to them instead (scripts/repositories.json)
+/repos/
+# Downloaded third-party tools
+/tools/
+# Local logs (paths, timestamps, update history)
+/logs/
+*.log
+/assets/
+
+# --- Build / tool noise ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.hci.xml
+
+# --- OS / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
