@@ -1,3 +1,9 @@
+> **This fork adds [`windows/`](windows/): ULLA research and tooling for stock
+> AirPods Pro 3 from a Windows PC** (AAP `0x25` trigger from Windows, the 5 GHz
+> page-scan analysis, and an SDR page-probe toolkit). **SDR owners:** one
+> over-the-air test would settle whether the buds answer a 5 GHz page; see
+> [`windows/CONTRIBUTING.md`](windows/CONTRIBUTING.md). Upstream README below.
+
 # openulla: reverse engineering Apple's H2 5 GHz lossless audio link (AirPods Pro 2 USB-C, Vision Pro)
 
 Apple sells it as "20-bit, 48 kHz Lossless Audio with a massive reduction in
