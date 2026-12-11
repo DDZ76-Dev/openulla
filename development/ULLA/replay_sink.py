@@ -16,9 +16,10 @@ from unicorn.arm_const import (
     UC_ARM_REG_SP,
 )
 
-sys.path.insert(
-    0, str(Path(__file__).resolve().parents[2] / "repos/openulla-colorfulshadow/tools")
-)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from openulla_path import openulla_path  # noqa: E402
+
+sys.path.insert(0, openulla_path("tools"))
 from vision_classic_baseband import (
     advance_hop_prng,
     build_auxiliary_block,

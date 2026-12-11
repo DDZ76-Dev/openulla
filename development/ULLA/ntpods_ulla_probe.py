@@ -12,8 +12,10 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "repos/openulla-original"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from openulla_path import openulla_path
+
+sys.path.insert(0, openulla_path(prefer="openulla-original"))
 from openulla import aap
 import uhi_model
 

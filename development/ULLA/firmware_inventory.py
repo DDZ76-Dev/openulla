@@ -12,7 +12,10 @@ from struct import unpack_from
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "repos/openulla-original/tools"))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from openulla_path import openulla_path
+
+sys.path.insert(0, openulla_path("tools", prefer="openulla-original"))
 import ftab
 import uarp
 
